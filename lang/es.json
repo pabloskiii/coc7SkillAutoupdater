@@ -1,0 +1,14 @@
+{
+  "CoC7SkillAutoupdater.ButtonLabel": "Subir Habilidades",
+  "CoC7SkillAutoupdater.DialogTitle": "Autoactualizador de Habilidades",
+  "CoC7SkillAutoupdater.SelectSkill": "Habilidad",
+  "CoC7SkillAutoupdater.Attempts": "Intentos",
+  "CoC7SkillAutoupdater.Hint": "Cada intento tira la habilidad; si se falla la tirada, la habilidad aumenta 1D10. Los intentos se ejecutan de forma secuencial.",
+  "CoC7SkillAutoupdater.Run": "Tirar",
+  "CoC7SkillAutoupdater.Cancel": "Cancelar",
+  "CoC7SkillAutoupdater.NoSkills": "Este personaje no tiene habilidades que subir.",
+  "CoC7SkillAutoupdater.SkillNotFound": "No se ha encontrado la habilidad seleccionada.",
+  "CoC7SkillAutoupdater.NoDevelopSkill": "Esta versión del sistema no soporta developSkill(). Se requiere CoC7 0.10.5+.",
+  "CoC7SkillAutoupdater.SummaryFlavor": "Autoactualizador de Habilidades — Resumen",
+  "CoC7SkillAutoupdater.Summary": "<strong>{skill}</strong> — {attempts} intento(s): {start}% &rarr; {end}% ({delta})"
+}

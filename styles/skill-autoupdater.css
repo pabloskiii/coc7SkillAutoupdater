@@ -1,0 +1,27 @@
+.coc7-skill-autoupdater-form .form-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.coc7-skill-autoupdater-form .form-group label {
+  flex: 0 0 auto;
+  font-weight: bold;
+}
+
+.coc7-skill-autoupdater-form select,
+.coc7-skill-autoupdater-form input[type='number'] {
+  flex: 1 1 auto;
+}
+
+.coc7-skill-autoupdater-form .notes {
+  margin: 8px 0 0;
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+.coc7-skill-autoupdater-summary {
+  line-height: 1.4;
+}

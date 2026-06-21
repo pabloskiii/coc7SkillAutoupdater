@@ -1,0 +1,14 @@
+{
+  "CoC7SkillAutoupdater.ButtonLabel": "Improve Skills",
+  "CoC7SkillAutoupdater.DialogTitle": "Skill Autoupdater",
+  "CoC7SkillAutoupdater.SelectSkill": "Skill",
+  "CoC7SkillAutoupdater.Attempts": "Attempts",
+  "CoC7SkillAutoupdater.Hint": "Each attempt rolls the skill; on a failed roll the skill increases by 1D10. Attempts run sequentially.",
+  "CoC7SkillAutoupdater.Run": "Roll",
+  "CoC7SkillAutoupdater.Cancel": "Cancel",
+  "CoC7SkillAutoupdater.NoSkills": "This character has no skills to improve.",
+  "CoC7SkillAutoupdater.SkillNotFound": "The selected skill could not be found.",
+  "CoC7SkillAutoupdater.NoDevelopSkill": "This system version does not support developSkill(). CoC7 0.10.5+ is required.",
+  "CoC7SkillAutoupdater.SummaryFlavor": "Skill Autoupdater — Summary",
+  "CoC7SkillAutoupdater.Summary": "<strong>{skill}</strong> — {attempts} attempt(s): {start}% &rarr; {end}% ({delta})"
+}

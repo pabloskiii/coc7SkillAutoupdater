@@ -1,0 +1,49 @@
+{
+  "id": "coc7-skill-autoupdater",
+  "title": "CoC7 Skill Autoupdater",
+  "description": "Adds a header button to the Call of Cthulhu 7th Edition character sheet to attempt skill development rolls (improvement checks) in batch: pick a skill, choose how many attempts, and each failed skill roll increases the skill by 1D10. Skills are detected dynamically from the actor, including homebrew/custom skills.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "pabloskiii",
+      "url": "https://github.com/pabloskiii"
+    }
+  ],
+  "compatibility": {
+    "minimum": "11",
+    "verified": "11.315",
+    "maximum": "12"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "CoC7",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.10.5"
+        }
+      }
+    ]
+  },
+  "scripts": [
+    "scripts/skill-autoupdater.js"
+  ],
+  "styles": [
+    "styles/skill-autoupdater.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "url": "https://github.com/pabloskiii/coc7SkillAutoupdater",
+  "manifest": "https://github.com/pabloskiii/coc7SkillAutoupdater/releases/latest/download/module.json",
+  "download": "https://github.com/pabloskiii/coc7SkillAutoupdater/releases/latest/download/module.zip"
+}
